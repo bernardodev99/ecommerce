@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link href="style.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+    <div class="header">
+        <div class="container">
+            <div class="navabar">
+                <div class="logo">
+                    <img src="images/bc-logo.png" width="125px">
+                </div>
+                <nav>
+                    <ul id="MenuItems">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="">Carros</a></li>
+                        <li><a href="about.html">Sobre</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                        <li><a href="">Entrar/Cadastrar</a></li>
+                    </ul>
+                </nav>
+                <img src="images/cart.png" width="30px" height="30px">
+                <img src="images/menu.png" class="menu-icon" onclick="menutoggle()">
+            </div>
+            <div class="paragraph">
+                <div class="para-1">
+                    <h1>Estoque mais exclusivo do Brasil <br>Experimente o extraordinário</h1>
+                    <p>Exclusividade não está no nome. Está na seleção.<br>Feito para quem já entendeu que automóvel não
+                        é só transporte. <br>é linguagem, status e experiência.</p>
+                    <a href="" class="button">Saiba Mais</a>
+                </div>
+                <div class="para-2">
+                    <img src="images/pngimg.com - porsche_PNG102845.png">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-----------------------sessão das categorias-------------------------------->
+    <div class="categories">
+        <div class="small-container">
+            <div class="paragraph">
+                <div class="para-3">
+                    <img src="images/Carros ESPORTIVOS.png">
+                </div>
+                <div class="para-3">
+                    <img src="images/caminhonetes.png">
+                </div>
+                <div class="para-3">
+                    <img src="images/suv.png">
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <!-----------------------SESSÃO DE PRODUTOS 1-------------------------------->
+    <div class="novidades">
+        <h2 class="title">NOVIDADES NO SHOWROOM </h2>
+        <div class="paragraph">
+            <div class="para-4">
+              <a href="rsq8.html"><img src="images/andre-veiculos-audi-rs-q8-Audi-RS-Q8-Branca-2021-01-1-1600x1200.jpg" ></a>
+                <h4>Audi RS Q8</h4>
+
+                <p>R$ 859.000,00</p>
+            </div>
+            <div class="para-4">
+                <a href="rsq8.html"> <img
+                    src="images/andre-veiculos-porsche-cayenne-s-e-hybrid-Porsche-Cayenne-S-E-Hybrid-Azul-2024-01-1-1600x1200.jpg"></a>
+                <h4>Porsche
+                    Cayenne S E-Hybrid
+                </h4>
+
+                <p>R$875.000,00</p>
+            </div>
+            <div class="para-4">
+                <a href="cayene-turbo.html"><img
+                    src="images/andre-veiculos-porsche-cayenne-turbo-e-hybrid-coupe-Porsche-Cayenne-Turbo-E-Hybrid-Coupe-Giz-2024-01-1-1600x1200.jpg"></a>
+                <h4>Porsche
+                    Cayenne Turbo E-Hybrid Coupe</h4>
+
+                <p>R$1.375.000,00</p>
+            </div>
+            <div class="para-4">
+                <a href="812-gts.html"><img
+                    src="images/andre-veiculos-ferrari-812-gts-Ferrari-812-GTS-Amarelo-Ardila-2022-01-1-1600x1200.jpg "></a>
+                <h4>Ferrari
+                    812 GTS</h4>
+
+                <p>R$ 6.750.000,00</p>
+            </div>
+        </div>
+        <!----------SESSÃO DE PRODUTOS 2 - BLINDADOS ----------->
+        <h2 class="title">BLINDADOS</h2>
+        <div class="paragraph">
+            <div class="para-4">
+                <a href="urus-LP650.html"><img
+                    src="images/andre-veiculos-lamborghini-urus-lp650-4-Lamborghini-Urus-LP650-4-preto-2019-01-1600x1200.jpg"></a>
+                <h4>Lamborghini
+                    Urus LP650-4
+                </h4>
+
+                <p>R$2.690.000,00</p>
+                <p>2019 - 15.562km</p>
+            </div>
+            <div class="para-4">
+               <a href="g63.html"> <img
+                    src="images/andre-veiculos-mercedes-benz-amg-g-63-Mercedes-Benz-AMG-G63-Preto-2020-01-1-1600x1200.jpg"></a>
+                <h4>Mercedes-Benz
+                    AMG G 63</h4>
+
+                <p>R$1.790.000,00</p>
+                <p>2020 - 25.639km</p>
+            </div>
+            <div class="para-4">
+                <a href="x6m.html"><img
+                    src="images/andre-veiculos-bmw-x6-m-competition-BMW-X6-M-Competition-Cinza-2024-01-1-1600x1200.jpg"></a>
+                <h4>BMW
+                    X6 M Competition</h4>
+
+                <p>R$1.090.000,00</p>
+                <p>2024 - 32.220km </p>
+            </div>
+            <div class="para-4">
+               <a href="gle-63.html"> <img
+                    src="images/andre-veiculos-mercedes-benz-amg-gle-63-s-coupe-Mercedes-Benz-AMG-GLE-63-S-Coupe-Preto-2021-01-1-1600x1200.jpg"></a>
+                <h4>Mercedes-Benz
+                    AMG GLE 63 S Coupe
+                </h4>
+
+                <p>R$875.000,00</p>
+                <p>2021 - 24.718km</p>
+            </div>
+        </div>
+        <!---------- SESSÃO DE PRODUTOS 3 - CONFIG EXCLUSIVAS------------>
+        <h2 class="title">EXCLUSIVIDADES</h2>
+        <div class="paragraph">
+            <div class="para-4">
+                <a href="911-gt3.html"><img src="images/andre-veiculos-porsche-911-gt3-rs-Porsche-911-GT3-RS-Cinza-2023-01-1-1600x1200.jpg"></a>
+                <h4>Porsche
+                    911 GT3 RS</h4>
+                <p>R$ 3.350.000,00</p>
+                <p>2023 - 5.759km</p>
+            </div>
+            <div class="para-4">
+                <a href="296-gts.html"><img src="images/andre-veiculos-ferrari-296-gts-Ferrari-296-GTS-Vermelha-2024-01-1-1600x1200.jpg"></a>
+                <h4>Ferrari
+                    296 GTS</h4>
+                <p>R$ 3.750.000,00</p>
+                <p>2024 - 988km</p>
+            </div>
+            <div class="para-4">
+               <a href="sl63.html"> <img
+                    src="images/andre-veiculos-mercedes-benz-sl-63-amg-e-performance-Mercedes-Benz-SL-63-AMG-E-Performance-Prata-High-Tech-Magno-2025-01-1-1600x1200.jpg"></a>
+                <h4>SL 63 AMG E-Performance</h4>
+
+                <p>R$ 2.390.000,00</p>
+                <p>2025 - 0km</p>
+            </div>
+            <div class="para-4">
+                <a href="urus-performace.html"><img
+                    src="images/andre-veiculos-lamborghini-urus-performante-Lamborghini-Urus-Performante-Verde-Viper-2024-01-1-1600x1200.jpg"></a>
+                <h4>Lamborghini
+                    Urus Performante</h4>
+                <p>R$ 4.190.000,00</p>
+                <p>2024 - 2.110km</p>
+            </div>
+        </div>
+        <!----------Os Mais Vendidos------------>
+        <h2 class="title">Premium Cars</h2>
+        <div class="paragraph">
+            <div class="para-4">
+                <a href="320-msport.html"><img src="images/andre-veiculos-bmw-320i-m-sport-BMW-320I-M-Sport-Branca-2023-01-1-1600x1200.jpg"></a>
+                <h4>BMW
+                    320i M Sport</h4>
+                <p>R$ 289.000,00</p>
+                <p>2023 - 22.583km</p>
+            </div>
+            <div class="para-4">
+                <a href="velar-p400e.html"><img
+                    src="images/andre-veiculos-land-rover-range-rover-velar-p400e-r-dynamic-s-Range-Rover-Velar-P400e-R-Dynamic-S-Branco-2023-01-1-1600x1200.jpg"></a>
+                <h4>Velar P400e R-Dynamic S</h4>
+                <p>R$ 429.000,00</p>
+                <p>2023 - 59.186km</p>
+            </div>
+            <div class="para-4">
+                <a href="x4-drive.html"><img
+                    src="images/andre-veiculos-bmw-x4-xdrive-30i-m-sport-BMW-X4-XDrive-30i-M-Sport-Preto-2024-01-1-1600x1200.jpg"></a>
+                <h4>BMW
+                    X4 XDrive 30i M Sport</h4>
+                <p>R$ 425.000,00</p>
+                <p>2024 - 13.691km</p>
+            </div>
+            <div class="para-4">
+                <a href="gla200.html"><img
+                    src="images/andre-veiculos-mercedes-benz-gla-200-amg-line-Mercedes-Benz-GLA-200-AMG-Line-Preto-2022-01-1-1600x1200.jpg"></a>
+                <h4>Mercedes-Benz
+                    GLA 200 AMG Line</h4>
+                <p>R$ 275.000,00</p>
+                <p>2022 - 35.640km</p>
+            </div>
+        </div>
+    </div>
+
+    <!--------------------NOSSA LOJA-------------------->
+    <div class="offer">
+        <div class="small-container">
+            <div class="paragraph">
+                <div class="para-2">
+                    <img src="images/ChatGPT Image 7 de ago. de 2025, 08_52_34.png" class="offer-img">
+                </div>
+                <div class="para-2">
+                    <p class="p-banner">Exclusividade e Confiança.</p>
+                    <h1 class="h1-banner">Conduzindo a
+                        Excelência</h1>
+                    <p>A Bernisa é referência no mercado de automóveis multimarcas premium
+
+                        Com foco em veículos superesportivos e exclusivos,
+                        destaca-se pela personalidade nos negócios, qualidade
+                        do estoque e fidelidade dos mais de vinte mil clientes
+                        no país, conquistados nessa trajetória
+                    </p>
+                    <a href="" class="button">Conheça &#8594;</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!---------------------DEPOIMENTOS------------------->
+    <div class="test">
+        <div class="small-container">
+            <div class="paragraph">
+                <div class="para-3">
+                    <i class="fa fa-quote-left"></i>
+                    <p>Sempre amei esportivos e sempre dei preferência em comprar nas concessinárias, mas depois que
+                        conheci a Bernisa, encontrei exclusivades de verdade e com a melhor negociação do Brasil. Um
+                        abraço de SP-BR.</p>
+                    <div class="rating">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <img src="images/Bernardo.png">
+                    <h3>Bernardo Ribeiro</h3>
+                </div>
+                <div class="para-3">
+                    <i class="fa fa-quote-left"></i>
+                    <p>Bernisa se preocupa com o cliente desde o primeiro contato. O veículo que estava procurando nem
+                        tinha em estoque e eles me ofereceram o serviço de captação. Encontraram a melhor opção pra mim.
+                        Excelência e exclusivade é aqui. PARANÁ-BR</p>
+                    <div class="rating">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+
+                    </div>
+                    <img src="images/diego.png">
+                    <h3>Diego Faria</h3>
+                </div>
+                <div class="para-3">
+                    <i class="fa fa-quote-left"></i>
+                    <p>Agradecer especialmente ao Bernardo... Venho fazendo upgrades com a Bernisa desde os 400k e hoje
+                        realizo o meu maior sonho de upgrade. Obrigado pela parceria e que venham as próximas. Nova Lima
+                        - BR</p>
+                    <div class="rating">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <img src="images/Leonardo.png">
+                    <h3>Leonardo Araújo</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--------brands------------>
+    <div class="brands">
+        <div class="small-container">
+            <div class="paragraph">
+                <div class="para-5">
+                    <img src="images/porsche-logo-0 (2).png">
+                </div>
+                <div class="para-5">
+                    <img src="images/ferrari-ges-logo-png-transparent.png">
+                </div>
+                <div class="para-5">
+                    <img src="images/Lamborghini-Logo-1998.png">
+                </div>
+                <div class="para-5">
+                    <img src="images/BMW-Logo.wine.png">
+                </div>
+                <div class="para-5">
+                    <img src="images/mercedes-benz-1-logo-png-transparent.png">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!----------------footer-------------->
+    <div class="footer">
+        <div class="container">
+            <div class="paragraph">
+                <div class="footer-para1">
+                    <h3>Baixe nosso App</h3>
+                    <p>Faça o download em Android ou IOS</p>
+                    <div class="app-logo">
+                        <img src="images/play-store.png">
+                        <img src="images/app-store.png">
+                    </div>
+                </div>
+                <div class="footer-para2">
+                    <img src="images/bc-logo.png">
+                    <p>Exclusividades e Veículos Premiums<br> Tradição desde 2019</p>
+                </div>
+                <div class="footer-para3">
+                   
+                <div class="footer-para4">
+                    <h3>Siga-nos</h3>
+                    <ul>
+                        <li><a href=""><i class="fa fa-twitter"></i> Twitter</a></li>
+                        <li><a href=""><i class="fa fa-instagram"></i> Instagram</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <p class="copyright">Copyright 2025 BERNISA PREMIUM CARS</p>
+        </div>
+    </div>
+    <script>
+        var MenuItems = document.getElementById("MenuItems");
+        MenuItems.style.maxHeight = "0px";
+
+        function menutoggle() {
+            if (MenuItems.style.maxHeight == "0px") {
+                MenuItems.style.maxHeight = "200px"
+            } else {
+                MenuItems.style.maxHeight = "0px"
+            }
+        }
+    </script>
+</body>
+
+</html>

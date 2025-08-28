@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nós</title>
+    <link rel="stylesheet" href="about.css">
+</head>
+
+<body>
+    <div class="header">
+        <div class="container">
+            <div class="navabar">
+                <div class="logo">
+                    <a href="index.html"><img src="images/bc-logo.png" width="125px"></a>
+                </div>
+                <nav>
+                    <ul id="MenuItems">
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="produtos.html">Produtos</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                        <li><a href="conta.html">Conta</a></li>
+                    </ul>
+                </nav>
+                <img src="images/cart.png" width="30px" height="30px">
+                <img src="images/menu.png" class="menu-icon" onclick="menutoggle()">
+            </div>
+        </div>
+    </div>
+
+
+    <section class="about">
+        <div class="container about-content">
+            <div class="about-text">
+                <h2>Quem Somos</h2>
+                <p>
+                    A Bernisa Premium Motors é referência nacional no mercado de automóveis multimarcas premium.
+                    Com foco em veículos superesportivos e exclusivos, conquistou ao longo de sua trajetória a confiança
+                    de mais de 20 mil clientes em todo o Brasil.<br><br>
+
+                    O compromisso da Bernisa vai além da comercialização de veículos: a marca se destaca pela
+                    personalidade nos negócios, pela qualidade impecável do estoque e pela fidelidade dos clientes que
+                    acompanham essa jornada de sucesso.<br><br>
+
+                    Cada automóvel entregue carrega não apenas tecnologia e desempenho, mas também a essência da
+                    exclusividade e do luxo, valores que definem a Bernisa como uma das maiores referências no setor de
+                    veículos premium do país.<br>
+                </p>
+                <p>
+                    Na Bernisa Premium Motors, cada detalhe é pensado para oferecer luxo, confiança e exclusividade,
+                    atributos que definem não apenas os veículos em seu portfólio, mas toda a experiência de compra e
+                    relacionamento com a marca.
+                </p>
+            </div>
+            <div class="about-image">
+                <img src="images/ChatGPT Image 7 de ago. de 2025, 08_52_34.png" alt="Foto sobre nós">
+            </div>
+        </div>
+    </section>
+
+
+    <section class="team">
+        <div class="container">
+            <h2>Nosso Time</h2>
+            <div class="team-cards">
+                <div class="card">
+                    <img src="https://via.placeholder.com/200" alt="Membro 1">
+                    <h3>Nome 1</h3>
+                    <p>Cargo</p>
+                </div>
+                <div class="card">
+                    <img src="https://via.placeholder.com/200" alt="Membro 2">
+                    <h3>Nome 2</h3>
+                    <p>Cargo</p>
+                </div>
+                <div class="card">
+                    <img src="https://via.placeholder.com/200" alt="Membro 3">
+                    <h3>Nome 3</h3>
+                    <p>Cargo</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Sua Empresa. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        let MenuItems = document.getElementById("MenuItems");
+        MenuItems.style.maxHeight = "0px";
+        function menutoggle() {
+            if (MenuItems.style.maxHeight == "0px") {
+                MenuItems.style.maxHeight = "200px";
+            } else {
+                MenuItems.style.maxHeight = "0px";
+            }
+        }
+    </script>
+</body>
+
+</html>
